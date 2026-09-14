@@ -29,11 +29,11 @@ export const Banner = () => {
                   />
                 </h1>
                 <p>
-                  <b>EngSci @ UofT</b> &nbsp;|&nbsp;  Photonic integrated circuit design acceleration.
+                  <b>EngSci ECE @ UofT</b> &nbsp;|&nbsp;  Photonic integrated circuit design acceleration.
                 </p>
                 <div className="social-links">
                   <a href="https://github.com/PRU1" target="_blank" rel="noopener noreferrer" className="btn btn-social github mx-1" aria-label="GitHub" title="GitHub">
-                    <Github className="social-icon-svg" />
+ub className="social-icon-svg" />
                   </a>
                   <a href="https://www.linkedin.com/pranav-upreti" target="_blank" rel="noopener noreferrer" className="btn btn-social linkedin mx-1" aria-label="LinkedIn" title="LinkedIn">
                     <Linkedin className="social-icon-svg" />

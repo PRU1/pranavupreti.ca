@@ -2,7 +2,7 @@ import { ProjectCard } from "./ProjectCard";
 
 const projects = [
   {
-    title: "plot2spectra",
+    title: "plot2spectra (WIP)",
     description: "Digitizes published figures back into numerical data. Reimplements an optical-flow inspired curve tracer. Axis and tick detection powered by Claude Vision.",
     tags: ["Python", "Computer Vision", "Claude API"],
     link: "https://github.com/PRU1",

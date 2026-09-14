@@ -69,14 +69,14 @@ html {
 }
 
 body {
-  width: 87.5%;
+  width: 100%;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 12.5%;
   font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif !important;
   background-color: #fff2e7 !important;
   color: #403d3d;
   max-width: 1400px;
+  overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -204,6 +204,40 @@ p.danger {
 .site-nav-link:hover {
   opacity: 1;
 }
+.site-nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  color: #403d3d;
+  padding: 4px;
+  margin: -4px;
+}
+
+@media (max-width: 780px) {
+  .site-nav {
+    padding: 14px 6%;
+    position: relative;
+  }
+  .site-nav-toggle {
+    display: flex;
+  }
+  .site-nav-links {
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 260ms ease-in-out;
+  }
+  .site-nav.is-open .site-nav-links {
+    max-height: 400px;
+  }
+  .site-nav-link {
+    width: 100%;
+    padding: 14px 0;
+    border-top: 1px solid rgba(64,61,61,0.12);
+  }
+}
 
 /************ Banner (Hero) Css ************/
 .banner {
@@ -213,6 +247,7 @@ p.danger {
   padding: 40px 6%;
   display: flex;
   align-items: center;
+  justify-content: center;
   box-sizing: border-box;
 }
 .hero-inner {
@@ -323,18 +358,50 @@ p.danger {
   .social-links .btn-social { width: 40px; height: 40px; }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 780px) {
+  .banner {
+    padding: 28px 6%;
+  }
   .hero-row {
-    flex-direction: column;
+    flex-direction: column-reverse;
     align-items: center;
     text-align: center;
+    gap: 22px;
   }
   .hero-text {
     text-align: center;
   }
+  .banner h1 {
+    font-size: 34px;
+  }
+  .banner p {
+    font-size: 17px;
+  }
+  .hero-headshot {
+    width: 180px;
+    height: 180px;
+  }
+  .hero-scroll-wrap {
+    margin-top: 22px;
+  }
   .social-links {
     justify-content: center;
     display: flex;
+  }
+  .section-title {
+    font-size: 26px;
+  }
+  .section-wrap {
+    padding: 44px 6% 50px;
+  }
+  .about-section {
+    padding: 50px 6% 36px;
+  }
+  .gallery-section {
+    padding: 28px 6% 50px;
+  }
+  .footer {
+    padding: 44px 6% 36px;
   }
 }
 

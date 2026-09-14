@@ -27,3 +27,6 @@ yarn-error.log*
 
 # design planning
 /design_handoff_portfolio_redesign
+
+# local deployment notes
+/deploying.md
