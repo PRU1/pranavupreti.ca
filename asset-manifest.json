@@ -1,14 +1,25 @@
 {
   "files": {
-    "main.css": "/static/css/main.f2b59552.css",
-    "main.js": "/static/js/main.551265ff.js",
+    "main.css": "/static/css/main.2112d91f.css",
+    "main.js": "/static/js/main.449852cd.js",
     "static/js/453.16b309a6.chunk.js": "/static/js/453.16b309a6.chunk.js",
     "static/media/m6.png": "/static/media/m6.668c7485cc5a0e4a9301.png",
     "static/media/cover_photo.png": "/static/media/cover_photo.37ff24563d3346f38966.png",
     "static/media/m7.png": "/static/media/m7.9df624ae055fcc91bfab.png",
     "static/media/p1.png": "/static/media/p1.fb7134de4a23eaa816db.png",
     "static/media/m4.png": "/static/media/m4.23485d324ceaccd9c0f3.png",
+    "static/media/IMG_8672.png": "/static/media/IMG_8672.754f25749bfb61f910e6.png",
+    "static/media/IMG_7937.png": "/static/media/IMG_7937.aba517ddce0393936d7d.png",
+    "static/media/IMG_8147.png": "/static/media/IMG_8147.d5225021aa203f169499.png",
+    "static/media/IMG_8151.png": "/static/media/IMG_8151.c3428d4b0082db9fbf9e.png",
+    "static/media/IMG_7467.png": "/static/media/IMG_7467.11a62617d65817187e61.png",
     "static/media/famousMilo.jpeg": "/static/media/famousMilo.3af19677e8327d8ceb18.jpeg",
+    "static/media/IMG_8676.png": "/static/media/IMG_8676.4245b0c10a5434495266.png",
+    "static/media/IMG_8195.png": "/static/media/IMG_8195.2f69e8dec5de7f18a246.png",
+    "static/media/IMG_7360.png": "/static/media/IMG_7360.9543820ebd3e6bf91459.png",
+    "static/media/IMG_8222.png": "/static/media/IMG_8222.664decba47966c68f63d.png",
+    "static/media/IMG_8645.png": "/static/media/IMG_8645.1092bed01e641d4317e1.png",
+    "static/media/IMG_7674.png": "/static/media/IMG_7674.71505f29f93bcc8216f0.png",
     "static/media/et-book-bold-line-figures.svg": "/static/media/et-book-bold-line-figures.0a65b0565df651d2a133.svg",
     "static/media/et-book-roman-line-figures.svg": "/static/media/et-book-roman-line-figures.3e5ea53e09d37ebaeaa9.svg",
     "static/media/et-book-roman-old-style-figures.svg": "/static/media/et-book-roman-old-style-figures.0c03325283d2860db6ad.svg",
@@ -20,7 +31,7 @@
     "static/media/et-book-roman-line-figures.ttf": "/static/media/et-book-roman-line-figures.6b94337c017b950617c9.ttf",
     "static/media/et-book-roman-old-style-figures.ttf": "/static/media/et-book-roman-old-style-figures.bc7b7dcf802cd95e4169.ttf",
     "static/media/et-book-bold-line-figures.ttf": "/static/media/et-book-bold-line-figures.f61e31f5501bc2c2d0e9.ttf",
-    "static/media/industry.pdf": "/static/media/industry.2e2360629573d03080eb.pdf",
+    "static/media/PranavUpreti.pdf": "/static/media/PranavUpreti.34b3f89f1b5e2c653b47.pdf",
     "static/media/et-book-bold-line-figures.woff": "/static/media/et-book-bold-line-figures.6cbac1488b6c9a647065.woff",
     "static/media/et-book-roman-line-figures.woff": "/static/media/et-book-roman-line-figures.4ac21e22fa566a3a9d03.woff",
     "static/media/et-book-roman-old-style-figures.woff": "/static/media/et-book-roman-old-style-figures.e1efe4c3b39280c51c75.woff",
@@ -30,12 +41,12 @@
     "static/media/et-book-roman-old-style-figures.eot": "/static/media/et-book-roman-old-style-figures.44171ebd10a032726f36.eot",
     "static/media/et-book-display-italic-old-style-figures.eot": "/static/media/et-book-display-italic-old-style-figures.4abce91518b8e452e9f8.eot",
     "index.html": "/index.html",
-    "main.f2b59552.css.map": "/static/css/main.f2b59552.css.map",
-    "main.551265ff.js.map": "/static/js/main.551265ff.js.map",
+    "main.2112d91f.css.map": "/static/css/main.2112d91f.css.map",
+    "main.449852cd.js.map": "/static/js/main.449852cd.js.map",
     "453.16b309a6.chunk.js.map": "/static/js/453.16b309a6.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f2b59552.css",
-    "static/js/main.551265ff.js"
+    "static/css/main.2112d91f.css",
+    "static/js/main.449852cd.js"
   ]
 }
