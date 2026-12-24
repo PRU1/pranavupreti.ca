@@ -9,8 +9,8 @@ export const Skills = () => {
   return (
     <section className="section-wrap" id="skills">
       <div className="section-inner-narrow">
-        <p className="section-kicker">Skills &amp; Coursework</p>
-        <h2 className="section-title">What I work with</h2>
+        {/* <p className="section-kicker">Skills &amp; Coursework</p> */}
+        <h2 className="section-title">The toolbox</h2>
         <div className="skills-grid">
           {skillGroups.map((group) => (
             <div key={group.label}>

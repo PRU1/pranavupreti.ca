@@ -3,15 +3,14 @@ import { List, X } from 'react-bootstrap-icons';
 
 const navLinks = [
   { href: "#about", label: "About" },
-  { href: "#gallery", label: "Gallery" },
+  { href: "#research", label: "Research" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
-  { href: "#publications", label: "Research" },
   { href: "#contact", label: "Contact" },
 ];
 
-export const NavBar = () => {
+export const NavBar = ({ active }) => {
   const navRef = useRef(null);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -51,6 +50,7 @@ export const NavBar = () => {
           <a
             key={link.href}
             href={link.href}
+            aria-current={active === link.href ? "location" : undefined}
             className="site-nav-link"
             onClick={() => setIsOpen(false)}
           >

@@ -201,6 +201,7 @@ p.danger {
   color: #403d3d !important;
   opacity: 0.75;
 }
+.site-nav-link[aria-current] { color: #08735e !important; font-weight: bold; }
 .site-nav-link:hover {
   opacity: 1;
 }
@@ -227,7 +228,6 @@ p.danger {
     gap: 0;
     max-height: 0;
     overflow: hidden;
-    transition: max-height 260ms ease-in-out;
   }
   .site-nav.is-open .site-nav-links {
     max-height: 400px;
@@ -251,21 +251,20 @@ p.danger {
   box-sizing: border-box;
 }
 .hero-inner {
-  max-width: 760px;
+  max-width: 832px;
   margin: 0 auto;
   width: 100%;
   text-align: center;
 }
 .hero-row {
   display: flex;
-  align-items: stretch;
+  align-items: center;
   justify-content: center;
   gap: 32px;
   text-align: left;
-  flex-wrap: wrap;
 }
 .hero-text {
-  flex: 1 1 380px;
+  flex: 1;
   min-width: 260px;
 }
 .banner h1 {
@@ -284,10 +283,10 @@ p.danger {
   margin: 0 0 22px 0;
 }
 .hero-headshot {
-  width: 288px;
-  height: 288px;
+  width: min(45%, 360px);
+  aspect-ratio: 1;
   flex-shrink: 0;
-  border-radius: 50%;
+  border-radius: 18%;
   border: 1px solid rgba(64,61,61,0.2);
   display: flex;
   align-items: center;
@@ -302,7 +301,6 @@ p.danger {
   object-fit: cover;
   display: block;
   opacity: 1;
-  border-radius: 50%;
 }
 .hero-scroll-wrap {
   text-align: center;
@@ -378,8 +376,7 @@ p.danger {
     font-size: 17px;
   }
   .hero-headshot {
-    width: 180px;
-    height: 180px;
+    width: min(68vw, 260px);
   }
   .hero-scroll-wrap {
     margin-top: 22px;
@@ -394,12 +391,6 @@ p.danger {
   .section-wrap {
     padding: 44px 6% 50px;
   }
-  .about-section {
-    padding: 50px 6% 36px;
-  }
-  .gallery-section {
-    padding: 28px 6% 50px;
-  }
   .footer {
     padding: 44px 6% 36px;
   }
@@ -409,19 +400,27 @@ p.danger {
 .about-section {
   padding: 70px 6% 50px;
 }
-.about-section p {
+.about-copy p {
   font-size: 18px;
   line-height: 1.65;
   margin: 0 0 18px 0;
 }
-.about-section p:last-child {
+.about-copy p:last-child {
   margin-bottom: 0;
 }
 
-/************ Gallery Css ************/
-.gallery-section {
-  padding: 40px 6% 70px;
+.about-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
 }
+@media (max-width: 780px) {
+  .about-section { padding: 50px 6%; }
+  .about-layout { grid-template-columns: 1fr; }
+}
+
+/************ Gallery Css ************/
 .gallery-frame {
   position: relative;
   border-radius: 14px;
@@ -429,7 +428,8 @@ p.danger {
 }
 .gallery-frame img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
   display: block;
 }
 .gallery-caption {
@@ -467,6 +467,7 @@ p.danger {
 .gallery-nav-btn.prev { left: 12px; }
 .gallery-nav-btn.next { right: 12px; }
 .gallery-dots {
+  flex-wrap: wrap;
   display: flex;
   justify-content: center;
   gap: 8px;
@@ -516,41 +517,37 @@ p.danger {
 }
 
 /************ Experience Css ************/
-.timeline {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-  border-left: 2px solid rgba(19,168,136,0.35);
-  padding-left: 26px;
+.work-layout {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  gap: 32px;
 }
-.timeline-item {
-  position: relative;
+.work-list button {
+  width: 100%;
+  text-align: left;
+  padding: 13px 12px;
+  color: inherit;
+  border-left: 2px solid rgba(64,61,61,.15);
 }
-.timeline-dot {
-  position: absolute;
-  left: -32px;
-  top: 4px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #13a888;
+.work-list button:hover,
+.work-list button[aria-pressed="true"] {
+  background: rgba(19,168,136,.08);
+  color: #096955;
+  border-color: #13a888;
 }
-.timeline-item .timeline-date {
-  font-size: 13px;
-  color: #13a888;
-  letter-spacing: 0.4px;
-  margin: 0 0 4px 0;
+#work-details h3 {
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 1.3;
 }
-.timeline-item h4 {
-  font-size: 19px;
-  font-weight: 700;
-  margin: 0 0 4px 0;
-}
-.timeline-item p {
-  font-size: 16px;
-  line-height: 1.55;
-  opacity: 0.85;
-  margin: 0;
+#work-details h3 span,
+#work-details li::marker { color: #08735e; }
+#work-details ul { padding-left: 18px; }
+#work-details li { line-height: 1.5; margin-top: 12px; }
+@media (max-width: 660px) {
+  .work-layout { grid-template-columns: 1fr; gap: 20px; }
+  .work-list { display: flex; flex-wrap: wrap; }
+  .work-list button { width: auto; padding: 10px; font-size: 15px; }
 }
 
 /************ Skills Css ************/
@@ -571,18 +568,20 @@ p.danger {
   border-top: 1px solid rgba(64,61,61,0.15);
   padding-top: 20px;
 }
-.research-entry h4 {
+.research-entry + .research-entry { margin-top: 28px; }
+.research-entry h2 {
   font-size: 19px;
   font-weight: 700;
   margin: 0 0 4px 0;
 }
 .research-entry .research-meta {
   font-size: 15px;
-  color: #13a888;
+  color: #08735e;
   margin: 0 0 8px 0;
 }
+.research-entry p + * { display: block; margin-top: 10px; }
 .research-entry p {
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.55;
   opacity: 0.85;
   margin: 0;

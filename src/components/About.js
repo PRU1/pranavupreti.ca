@@ -1,17 +1,24 @@
+import { Gallery } from "./Gallery";
+
 export const About = () => {
   return (
     <section id="about" className="about-section">
-      <div className="section-inner-narrow">
-        <p className="section-kicker">About</p>
-        <p>
-          I'm an engineering student who wants to build the next generation of quantum computers. Currently I'm working with the Joyce Poon group in accelerating the design process for <b>photonic integrated circuit</b> (PIC) design. Our lab developed an agentic framework that translates human design intent into fab-ready layouts. I worked on developing a benchmarking suite to assess our framework. Most recently, I worked on integrating GDSFactory+ deterministic routing engines. This has improved layout reliability. We currently working on the first demonstration of fully agentic design flow, fabricated via CMC Microsystems.
+      <div className="section-inner-wide about-layout">
+        <div className="about-copy">
+          <h2 className="section-title">About</h2>
+          <p>
+            I'm a third year engineering student having fun with photonics. Currently working with the Joyce Poon group in <b>photonic integrated circuit</b> (PIC) design acceleration. We're developing tooling for fab-ready agentic chip design.
+            
+            In PIC design, I've worked on benchmarking agentic design frameworks and creating agent-friendly tools for layout. Most recently I contributed grating coupler, MMI cutback, and ring test structures to an AMF tapeout. Currently experimenting with the design and optimization of a dual layer, broad band grating coupler.
           </p>
           <p>
-          Outside of photonics, I'm interested in quantum computing. I audited CSC2332 (Introduction to Quantum Algorithms) and am involved with UTQC (University of Toronto Quantum Computing Club). I have also done embedded programming and hardware for UTBIOME's microfluidic droplet generator team.
-        </p>
-        <p>
-          Outside engineering and academics, I enjoy running, hiking, and recently rock climbing. Feel free to <a href="mailto:pranav.upreti@mail.utoronto.ca">reach out!</a>
-        </p>
+            Outside of photonics, I'm interested in quantum computing. I audited CSC2332 (Introduction to Quantum Algorithms). I have experience with embedded programming and hardware through UTBIOME's microfluidic droplet generator team.
+          </p>
+          <p>
+            Outside engineering and academics, I enjoy running, hiking, and recently rock climbing. Feel free to <a href="mailto:pranav.upreti@mail.utoronto.ca">reach out!</a>
+          </p>
+        </div>
+        <Gallery />
       </div>
     </section>
   );

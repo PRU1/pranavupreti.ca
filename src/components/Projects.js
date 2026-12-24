@@ -2,6 +2,13 @@ import { ProjectCard } from "./ProjectCard";
 
 const projects = [
   {
+    title: "Grating couplers & silicon photonic test structures",
+    description: "How much light do we lose coupling into a chip, and how much do we lose along the waveguide? I’m designing grating couplers and cutback structures for AMF’s SiPhab HP (300LSOI) process. Comparing paths of different lengths with identical couplers lets us separate propagation loss from coupling loss.",
+    tags: ["Silicon photonics", "Waveguide cutback", "Layout"],
+    link: "#research",
+    linkLabel: "Related research",
+  },
+  {
     title: "plot2spectra (WIP)",
     description: "Digitizes published figures back into numerical data. Reimplements an optical-flow inspired curve tracer. Axis and tick detection powered by Claude Vision.",
     tags: ["Python", "Computer Vision", "Claude API"],
@@ -31,10 +38,7 @@ export const Projects = () => {
   return (
     <section className="section-wrap" id="projects">
       <div className="section-inner-wide">
-        <p className="section-kicker text-center">Projects</p>
-        {/*
-        <h2 className="section-title text-center">Things I've built</h2>
-        */}
+        <h1 className="section-title">Projects</h1>
         <div className="project-grid">
           {projects.map((project) => (
             <ProjectCard key={project.title} {...project} />
